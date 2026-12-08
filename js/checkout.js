@@ -177,11 +177,23 @@
     const b = window.Builder.state;
     btn.disabled = true; btn.innerHTML = 'Placing your order…';
     $('#coErr') && $('#coErr').remove();
+    const payload = {
+      size: b.size, items: [...b.items], mode: co.mode, day: co.day, slot: co.slot, city: co.city,
+      name: co.name, phone: co.phone, address: co.address, gift: co.gift, card: co.card, msg: co.msg, pay: co.pay,
+    };
     try {
-      const o = await CrumbleAPI.placeOrder({
-        size: b.size, items: [...b.items], mode: co.mode, day: co.day, slot: co.slot, city: co.city,
-        name: co.name, phone: co.phone, address: co.address, gift: co.gift, card: co.card, msg: co.msg, pay: co.pay,
-      });
+      let o;
+      try { o = await CrumbleAPI.placeOrder(payload); }
+      catch (e) {
+        if (!e.noServer) throw e;
+        /* demo mode: no order server here (e.g. GitHub Pages), so confirm in this browser only */
+        o = CrumbleAPI.demoOrder({
+          ...payload,
+          pay: co.pay === 'bank' ? 'Bank transfer' : 'Card',
+          when: co.mode === 'nationwide' ? co.city : `${days()[co.day].top} · ${co.slot}`,
+          total: D.prices[b.size] + D.cards.find(c => c.id === co.card).price,
+        });
+      }
       swap(3, p4(o)); go(3);
       packAnim();
       window.Builder.reset();

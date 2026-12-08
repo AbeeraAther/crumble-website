@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: crumble
+    runtime: python
+    plan: free
+    buildCommand: "true"
+    startCommand: python server.py
+    envVars:
+      - key: CRUMBLE_PIN
+        sync: false

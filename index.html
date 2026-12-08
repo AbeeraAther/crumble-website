@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crumble Pakistan · Big cookies, baked fresh</title>
+<link rel="icon" href="assets/cut/classic.webp">
+<link rel="stylesheet" href="fonts/poppins.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+
+<!-- ============ LOADER: bitten cookie + counter ============ -->
+<div id="loader" aria-hidden="true">
+  <div class="loader-cookie">
+    <svg viewBox="0 0 400 400" class="loader-svg">
+      <defs>
+        <mask id="biteMask">
+          <rect width="400" height="400" fill="#fff"/>
+          <g id="bites" fill="#000"></g>
+        </mask>
+      </defs>
+      <image href="assets/cut/classic.webp" x="0" y="0" width="400" height="400" mask="url(#biteMask)"/>
+    </svg>
+    <div class="loader-crumbs"></div>
+  </div>
+  <img src="assets/logo.svg" alt="" class="loader-logo">
+  <div class="loader-count"><span id="loadNum">00</span></div>
+  <div class="loader-status" id="loadStatus">Preheating the oven</div>
+  <div class="loader-wipe"></div>
+</div>
+
+<!-- ============ PAGE TRANSITION: box flaps ============ -->
+<div id="flaps" aria-hidden="true">
+  <div class="flap flap-l"></div><div class="flap flap-r"></div>
+  <div class="flap-badge"><img src="assets/logo.svg" alt=""></div>
+</div>
+
+<!-- ============ ANNOUNCEMENT ============ -->
+<div class="announce"><div class="announce-track">
+  <span>Card payment orders are dispatched on the next working day</span><i>●</i>
+  <span>Bank transfer orders dispatch within 1–2 working days</span><i>●</i>
+  <span>Nationwide delivery in 3–7 days</span><i>●</i>
+  <span>Monthly Drop: Salted Caramel Brownie is here</span><i>●</i>
+  <span>Card payment orders are dispatched on the next working day</span><i>●</i>
+  <span>Bank transfer orders dispatch within 1–2 working days</span><i>●</i>
+  <span>Nationwide delivery in 3–7 days</span><i>●</i>
+  <span>Monthly Drop: Salted Caramel Brownie is here</span><i>●</i>
+</div></div>
+
+<!-- ============ HEADER ============ -->
+<header class="nav">
+  <nav class="nav-links">
+    <a href="#flavours" data-scroll>Flavours</a>
+    <a href="#build" data-scroll>Build a box</a>
+    <a href="#corporate" data-scroll>Corporate</a>
+    <a href="#story" data-scroll>Our story</a>
+  </nav>
+  <a href="#top" class="nav-logo" data-scroll aria-label="Crumble home"><img src="assets/logo.svg" alt="crumble"></a>
+  <div class="nav-right">
+    <a href="#build" class="btn btn-blue btn-sm" data-scroll>Your box <span class="nav-count" id="navCount">0</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-copy">
+    <span class="pill">Baked fresh · Delivered nationwide</span>
+    <h1 class="hero-title">
+      <span class="line"><span>Perfect crunch.</span></span>
+      <span class="line"><span class="accent">Molten inside.</span></span>
+    </h1>
+    <p class="hero-sub reveal-up">Big, gooey, made-to-order cookies from Islamabad, packed in our blue box and sent anywhere in Pakistan.</p>
+    <div class="hero-ctas reveal-up">
+      <a href="#build" class="btn btn-blue" data-scroll>Build your box <span class="arrow">→</span></a>
+      <a href="#flavours" class="btn btn-ghost" data-scroll>See the flavours</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-plate"></div>
+    <video class="hero-video" src="assets/video/V1-hero-loop-wide.mp4" poster="assets/web/A1-hero.webp" autoplay muted loop playsinline></video>
+    <img src="assets/cut/classic.webp" class="float-cookie fc-1" alt="">
+    <img src="assets/cut/salted-caramel.webp" class="float-cookie fc-2" alt="">
+    <img src="assets/cut/lotus-lava.webp" class="float-cookie fc-3" alt="">
+  </div>
+</section>
+
+<!-- ============ OFFER CARD (stacks over hero) ============ -->
+<section class="offer-wrap">
+  <div class="offer-card">
+    <div class="offer-sticker">
+      <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs>
+        <text><textPath href="#circ">BAKED FRESH • BIG COOKIES • BAKED FRESH • BIG COOKIES • </textPath></text></svg>
+      <img src="assets/cut/classic.webp" alt="">
+    </div>
+    <div class="offer-big">
+      <div><span class="ob-n">4</span> for <b>Rs 1,950</b></div>
+      <div><span class="ob-n">8</span> for <b>Rs 3,750</b></div>
+    </div>
+    <ul class="offer-rows">
+      <li><b>Every flavour, same price</b><span>Mix any of our 10 cookies in one box.</span></li>
+      <li><b>Nationwide, 3–7 days</b><span>Card orders dispatch the next working day.</span></li>
+      <li><b>Local delivery or pickup</b><span>Islamabad & Rawalpindi, pick your day and slot.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ BOX SIZES ============ -->
+<section class="sizes" id="sizes">
+  <span class="pill pill-blue">Shop</span>
+  <h2 class="sec-title"><span class="line"><span>Pick a box.</span></span></h2>
+  <div class="sizes-grid">
+    <a href="#build" class="size-card" data-size="4" data-scroll>
+      <span class="size-num">4</span>
+      <img src="assets/web/A4-box-of-4.webp" alt="Box of 4" class="size-img">
+      <div class="size-meta"><b>Box of 4</b><span>A personal treat</span><em>Rs 1,950</em></div>
+    </a>
+    <a href="#build" class="size-card" data-size="8" data-scroll>
+      <span class="size-num">8</span>
+      <img src="assets/web/A4-box-of-8.webp" alt="Box of 8" class="size-img">
+      <div class="size-meta"><b>Box of 8</b><span>For sharing the joy</span><em>Rs 3,750</em></div>
+    </a>
+  </div>
+</section>
+
+<!-- ============ MONTHLY DROP ============ -->
+<section class="drop" id="drop">
+  <div class="drop-media">
+    <video src="assets/video/V3-salted-caramel-wide.mp4" poster="assets/web/A3-break-caramel.webp" muted loop playsinline autoplay></video>
+  </div>
+  <div class="drop-copy">
+    <span class="pill pill-white">Monthly Drop · December</span>
+    <h2 class="sec-title light"><span class="line"><span>Salted Caramel</span></span><span class="line"><span>Brownie.</span></span></h2>
+    <p>A fudgy, chocolate brownie cookie loaded with golden caramel pockets and finished with a sprinkle of fine sea salt. Here for a month, then it's gone.</p>
+    <button class="btn btn-white" data-add="salted-caramel">Add to box <span class="arrow">+</span></button>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS (pinned horizontal) ============ -->
+<section class="how" id="how">
+  <div class="how-pin">
+    <div class="how-head">
+      <span class="pill pill-white">How it works</span>
+      <h2 class="sec-title light">From a tap on your phone to a <em>blue box</em> at your door.</h2>
+    </div>
+    <div class="how-track" id="howTrack"></div>
+  </div>
+</section>
+
+<!-- ============ FLAVOUR SPOTLIGHT (pinned) ============ -->
+<section class="flavours" id="flavours">
+  <div class="fl-pin">
+    <div class="fl-bg"></div>
+    <div class="fl-label">Flavours</div>
+    <div class="fl-names" id="flNames"></div>
+    <div class="fl-stage" id="flStage"></div>
+    <div class="fl-info" id="flInfo"></div>
+    <div class="fl-count"><span id="flNum">01</span><small>/10</small></div>
+    <div class="fl-dots" id="flDots"></div>
+  </div>
+</section>
+
+<!-- ============ BUILD YOUR BOX ============ -->
+<section class="build" id="build">
+  <div class="build-head">
+    <div>
+      <span class="pill pill-blue">Build your box</span>
+      <h2 class="sec-title"><span class="line"><span>Build</span></span><span class="line"><span>your box.</span></span></h2>
+      <p>Pick a size, then tap the flavours you want. Mix and match, it's your box.</p>
+    </div>
+    <div class="build-floats">
+      <img src="assets/cut/kunafa.webp" class="bf bf-1" alt="">
+      <img src="assets/cut/midnight.webp" class="bf bf-2" alt="">
+      <div class="build-prices"><b>4 for Rs 1,950</b><b>8 for Rs 3,750</b></div>
+    </div>
+  </div>
+
+  <div class="builder">
+    <aside class="box-panel" id="boxPanel">
+      <div class="bp-top">
+        <span>Your box</span>
+        <div class="size-toggle" id="sizeToggle">
+          <button data-size="4" class="on">4</button><button data-size="8">8</button>
+        </div>
+      </div>
+      <div class="slots" id="slots"></div>
+      <div class="bp-presets">
+        <span>Or start from an assortment</span>
+        <div id="presets"></div>
+      </div>
+      <div class="bp-foot">
+        <div class="bp-total"><small id="bpFill">0 of 4 picked</small><b id="bpTotal">Rs 1,950</b></div>
+        <button class="btn btn-white btn-block" id="checkoutBtn" disabled>Checkout <span class="arrow">→</span></button>
+      </div>
+    </aside>
+    <div class="flavour-grid" id="flavourGrid"></div>
+  </div>
+</section>
+
+<!-- mobile sticky tray -->
+<div class="tray" id="tray">
+  <div class="tray-slots" id="traySlots"></div>
+  <button class="btn btn-white btn-sm" id="trayBtn" disabled>Checkout</button>
+</div>
+
+<!-- ============ CORPORATE ============ -->
+<section class="corporate" id="corporate">
+  <div class="corp-img"><img src="assets/web/A8-corporate.webp" alt="Stacks of blue Crumble gift boxes"></div>
+  <div class="corp-copy">
+    <span class="pill pill-blue">Corporate gifts · Events & catering</span>
+    <h2 class="sec-title"><span class="line"><span>Gifts your team</span></span><span class="line"><span>won't regift.</span></span></h2>
+    <p>Treat your team members, impress your clients, or build new connections by sending them our scrumptious Crumble cookies. Birthdays, conferences, bridal showers or corporate meetings, we've got you covered.</p>
+    <div class="quote">
+      <p>“Ordered Crumble's corporate gift boxes for New Year's, absolute GAME CHANGER! Our clients are still raving about them!”</p>
+      <span>Shazya · Key Recruiter, Dignos</span>
+    </div>
+    <a href="mailto:info@crumblepakistan.com?subject=Corporate%20gifting" class="btn btn-blue">Talk to us about bulk orders <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<!-- ============ STORY ============ -->
+<section class="story" id="story">
+  <div class="story-inner">
+    <span class="pill pill-white">Our story</span>
+    <h2 class="sec-title light story-title">From a GIKI dorm room to doorsteps across Pakistan.</h2>
+    <div class="story-steps">
+      <div><b>01</b><p>It started in the dorm rooms of GIKI, with a humble countertop display on campus.</p></div>
+      <div><b>02</b><p>Demand grew, so we took a leap of faith and opened in Chaklala Scheme 3, Rawalpindi.</p></div>
+      <div><b>03</b><p>Today Crumble bakes for a sweet-tooth crowd all over the country, with nationwide delivery.</p></div>
+    </div>
+    <p class="story-sign">Spreading happiness, one cookie at a time.<br><b>Warmly, the Crumble Family</b></p>
+  </div>
+</section>
+
+<!-- ============ INSTAGRAM + CONTACT ============ -->
+<section class="insta">
+  <div class="insta-head">
+    <h3>@crumblepakistan</h3>
+    <a href="https://www.instagram.com/crumblepakistan/" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Follow on Instagram</a>
+  </div>
+  <div class="insta-strip" id="instaStrip">
+    <img src="assets/web/A3-break-chocolate.webp" alt=""><img src="assets/web/A5-assortment.webp" alt="">
+    <img src="assets/web/A3-break-kunafa.webp" alt=""><img src="assets/web/A6-4-delivered.webp" alt="">
+    <img src="assets/web/A3-break-hazelnut.webp" alt=""><img src="assets/web/A1-hero.webp" alt="">
+    <img src="assets/web/A3-break-caramel.webp" alt="">
+  </div>
+  <div class="contact-band">
+    <span><b>Visit</b> Office 37, 2nd Floor, Arena Mall, Gulberg Greens, Islamabad</span>
+    <span><b>Hours</b> Monday – Sunday, 12:00 PM – 11:30 PM</span>
+    <span><b>Email</b> <a href="mailto:info@crumblepakistan.com">info@crumblepakistan.com</a></span>
+  </div>
+</section>
+
+<!-- ============ CLOSING CTA ============ -->
+<section class="closing">
+  <h2 class="closing-title" id="closingTitle">Craving one yet?</h2>
+  <p>Box of 4 for Rs 1,950. Baked the day it ships.</p>
+  <a href="#build" class="btn btn-blue" data-scroll>Build your box <span class="arrow">→</span></a>
+  <img src="assets/web/A7-cookie-pile.webp" alt="A pile of Crumble cookies" class="closing-pile">
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="foot-cols">
+    <div><h4>Shop</h4><a href="#build" data-scroll>Build a box</a><a href="#flavours" data-scroll>All flavours</a><a href="#drop" data-scroll>Monthly Drop</a><a href="#corporate" data-scroll>Corporate gifting</a></div>
+    <div><h4>Store policies</h4><a href="https://crumblepakistan.com/pages/shipping-policy">Shipping policy</a><a href="https://crumblepakistan.com/policies/refund-policy">Refund policy</a><a href="https://crumblepakistan.com/policies/privacy-policy">Privacy policy</a></div>
+    <div><h4>Follow</h4><a href="https://www.instagram.com/crumblepakistan/">Instagram</a><a href="https://www.facebook.com/crumblecookiespk/">Facebook</a><a href="https://www.tiktok.com/@crumblepakistan">TikTok</a></div>
+    <div class="foot-news"><h4>Stay in the loop</h4><p>Monthly Drops first. We won't spam you, we promise.</p>
+      <form onsubmit="event.preventDefault();this.querySelector('button').textContent='You\'re in ✓'"><input type="email" placeholder="Email" required><button class="btn btn-white btn-sm">Subscribe</button></form></div>
+  </div>
+  <div class="foot-mark"><img src="assets/logo.svg" alt="crumble"></div>
+  <div class="foot-base"><span>© 2026 Crumble Pakistan</span><span>Concept redesign · pitch prototype</span></div>
+</footer>
+
+<!-- ============ CHECKOUT MODAL ============ -->
+<div class="modal" id="checkout" aria-hidden="true">
+  <div class="modal-scrim" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+    <button class="modal-x" data-close aria-label="Close">×</button>
+    <div class="co-steps"><span class="on">1</span><i></i><span>2</span><i></i><span>3</span></div>
+    <div class="co-viewport"><div class="co-track" id="coTrack"></div></div>
+  </div>
+</div>
+
+<div id="flyLayer" aria-hidden="true"></div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/smooth.js"></script>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/main.js"></script>
+<script src="js/builder.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

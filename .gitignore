@@ -1,0 +1,10 @@
+# live orders database (real customer names/phones) — never commit
+data/
+*.db
+*.db-journal
+
+# local tooling and working notes
+.claude/
+__pycache__/
+*.md
+!README.md

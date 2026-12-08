@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitchen board · Crumble</title>
+<link rel="icon" href="assets/cut/classic.webp">
+<link rel="stylesheet" href="fonts/poppins.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/kitchen.css">
+</head>
+<body class="kb">
+
+<div id="flaps" aria-hidden="true">
+  <div class="flap flap-l"></div><div class="flap flap-r"></div>
+  <div class="flap-badge"><img src="assets/logo.svg" alt=""></div>
+</div>
+
+<section class="kb-lock" id="lock" hidden>
+  <form class="kb-lock-card" id="lockForm" autocomplete="off">
+    <img src="assets/logo.svg" alt="crumble" class="kb-lock-logo">
+    <span class="pill pill-blue">Staff only</span>
+    <h2>Kitchen board</h2>
+    <p>Enter the kitchen PIN to see today's orders.</p>
+    <div class="pin" id="pin">
+      <input inputmode="numeric" aria-label="PIN digit 1"><input inputmode="numeric" aria-label="PIN digit 2"><input inputmode="numeric" aria-label="PIN digit 3"><input inputmode="numeric" aria-label="PIN digit 4">
+    </div>
+    <div class="pin-msg" id="pinMsg"></div>
+    <a href="index.html" class="kb-lock-back" data-back>&larr; Back to the shop</a>
+  </form>
+</section>
+
+<header class="kb-top">
+  <a href="index.html" class="kb-logo" data-back><img src="assets/logo.svg" alt="crumble"></a>
+  <span class="pill pill-blue">Kitchen board</span>
+  <span class="kb-live"><i></i>Live</span>
+  <div class="kb-top-right">
+    <span class="kb-clock" id="clock"></span>
+    <button class="btn btn-ghost btn-sm" id="resetDemo">Reset demo</button>
+    <button class="btn btn-ghost btn-sm" id="lockBtn">Lock</button>
+    <a href="index.html" class="btn btn-blue btn-sm" data-back>Back to shop <span class="arrow">→</span></a>
+  </div>
+</header>
+
+<main class="kb-main">
+  <section class="kb-hello">
+    <h1 id="hello">Good evening, kitchen.</h1>
+    <p>Orders from the website land here the moment they're placed. Tap a card to move it along.</p>
+  </section>
+
+  <section class="kb-stats" id="stats"></section>
+
+  <div class="kb-layout">
+    <section class="kb-board" id="board"></section>
+    <aside class="kb-side">
+      <div class="kb-panel">
+        <div class="kb-panel-head"><h3>Bake list</h3><span id="bakeTotal"></span></div>
+        <p class="kb-panel-sub">Everything in New + Baking, by flavour.</p>
+        <div id="bakeList"></div>
+      </div>
+      <div class="kb-panel kb-tip">
+        <b>Try it</b>
+        <p>Open the shop in another tab or on your phone, build a box and check out. Watch it drop into <em>New</em>.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<div class="kb-toast" id="toast"></div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/kitchen.js"></script>
+</body>
+</html>
